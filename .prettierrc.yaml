@@ -1,0 +1,12 @@
+---
+tabWidth: 2
+useTabs: false
+proseWrap: always
+printWidth: 80
+overrides:
+  - files:
+      - "*.yaml"
+      - "*.yml"
+    # Avoid https://github.com/prettier/prettier/issues/5599
+    options:
+      printWidth: 999
