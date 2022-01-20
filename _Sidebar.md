@@ -3,7 +3,7 @@
   1. [What is an Event?](Event-Driven-Architecture#what-is-an-event)
   1. [What is Event-Driven Architecture?](Event-Driven-Architecture#what-is-event-drive-architecture)
   1. [How are Events Different Than Commands?](Event-Driven-Architecture#how-are-events-different-than-commands)
-  1. [Microservices Need Bot](Event-Driven-Architecture#microservices-need-both)
+  1. [Microservices Need Both](Event-Driven-Architecture#microservices-need-both)
 - [Apache Kafka](Apache-Kafka)
   1. [What is Kafka?](Apache-Kafka#what-is-kafka)
   1. [Apache Kafka Basics](Apache-Kafka#apache-kafka-basics)

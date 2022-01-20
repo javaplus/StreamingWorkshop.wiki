@@ -20,7 +20,7 @@ problems.
 
 ## What is Event Storming
 
-EventStorming is a flexible workshop format for collaborative exploration of
+Event Storming is a flexible workshop format for collaborative exploration of
 complex business domains.
 
 ## How Does Event Storming Help with DDD?
