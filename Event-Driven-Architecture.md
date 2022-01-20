@@ -39,7 +39,7 @@ And if that last one didn't happen, we might eventually see an event like:
 > These events drive actions and reactions, and transform between different
 > streams, splitting, merging, and evolving like the pathways of your brain.”
 >
-> \- >
+> \-
 > [Event-Driven Architectures: Why Event-First Thinking Changes Everything](https://www.confluent.io/blog/journey-to-event-driven-part-1-why-event-first-thinking-changes-everything/)
 
 So event-driven focuses first on understanding the significant events taking
