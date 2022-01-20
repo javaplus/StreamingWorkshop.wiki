@@ -70,3 +70,44 @@ the past, but **commands** are requests for somthing to happen in the future.
 | Asynchronous                                          | Synchronous                                                          |
 | Producer knows nothing of Consumers (loosely coupled) | Consumer and Provider directly aware of each other (tightly coupled) |
 | Streaming                                             | APIs                                                                 |
+
+### APIs are Great for Commands...
+
+Imagine a family on a road trip. Consider the Car as an application, the Driver
+the API, and the Navigator as the consumer. The Navigator's job is to command
+the Car to go to the right location through communicating with the Driver. It
+might look something like this:
+
+![APIs for Commands](images/apis-for-commands.gif)
+
+### ...But Not So Great for Events
+
+Let's take the same setup. The Car is the application, the Driver is the API,
+but let's now look at all Passengers as consumers. In this scenario, the
+Passengers want to know when they get to their destination. If the only thing
+the Passengers have available is an API, then it looks something like this:
+
+No good. The Driver (interface) will eventually get tired and implement some
+kind of throttle like rate limiting.
+
+![APIs for Events](images/apis-for-events.gif)
+
+### Streams Are AWESOME for Events!
+
+Let's look at the second scenario again. The Car is the application, the
+Passengers are consumers, but instead of an API, the Driver now respresents a
+Stream. At the start of the journey, the Passengers let the Driver know their
+interest (subscribe to the topic). The Driver knows this is important, and so
+when they arrive, the Driver announces (publishes to the topic), "We're here!"
+Everyone is much happier.
+
+![Streams for Events](images/streams-for-events.gif)
+
+## Microservices Need Both
+
+APIs and Streams should not compete with each other. Rather, they complement
+each other. Microservices need to both accept commands and communicate events,
+so they should use both as the scenario demands. APIs and Streams go together
+like Peanut Butter and Jelly!
+
+![APIs and Streams Go Together Like Peanut Butter and Jelly](images/peanut-butter-and-jelly.png)
