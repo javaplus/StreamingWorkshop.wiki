@@ -80,6 +80,11 @@ might look something like this:
 
 ![APIs for Commands](images/apis-for-commands.gif)
 
+The Navigator's directions are meant specifically for the Driver, and the Driver
+responds accordingly. Feedback is immediate, and directed specifically to the
+Navigator so the Navigator knows the Driver got the message. Driver and
+Navigator are directly aware of each other and of the interaction.
+
 ### ...But Not So Great for Events
 
 Let's take the same setup. The Car is the application, the Driver is the API,
@@ -87,10 +92,10 @@ but let's now look at all Passengers as consumers. In this scenario, the
 Passengers want to know when they get to their destination. If the only thing
 the Passengers have available is an API, then it looks something like this:
 
-No good. The Driver (interface) will eventually get tired and implement some
-kind of throttle like rate limiting.
-
 ![APIs for Events](images/apis-for-events.gif)
+
+This is no good. The Driver (interface) will eventually get tired and implement
+some kind of throttle like rate limiting.
 
 ### Streams Are AWESOME for Events!
 
@@ -102,6 +107,9 @@ when they arrive, the Driver announces (publishes to the topic), "We're here!"
 Everyone is much happier.
 
 ![Streams for Events](images/streams-for-events.gif)
+
+Much better than using an API. The Driver makes a single announcement, and each
+consumer is free to respond in their own way and on their own schedule.
 
 ## Microservices Need Both
 
