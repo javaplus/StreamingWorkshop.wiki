@@ -18,7 +18,7 @@ to the model.
 Models - represents the core aspects of the domain and is used to solve related
 problems.
 
-## What is Event Storming
+## What is Event Storming?
 
 Event Storming is a flexible workshop format for collaborative exploration of
 complex business domains.
