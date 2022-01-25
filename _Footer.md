@@ -1,6 +1,6 @@
-Go to the
-[Hands-On Streaming Workshop](https://github.com/javaplus/StreamingWorkshop.wiki.git)
-to learn more!
+:star: Go to the
+[Hands-On Streaming Workshop](https://github.com/javaplus/StreamingWorkshop.git)
+to learn more! :star:
 
 And for more information, check out these resources:
 
