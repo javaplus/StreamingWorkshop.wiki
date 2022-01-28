@@ -1,5 +1,6 @@
-This wiki captures the introductory portion of a workshop given by Barry Tarlon
-(@javaplus) and David Day (@davidlday) at CodeMash 2022 called
+This wiki captures the introductory portion of a workshop given by
+[Barry Tarlton](https://github.com/javaplus/) (@javaplus) and
+[David Day](https://github.com/davidlday/) (@davidlday) at CodeMash 2022 called
 [Event Streaming, Catch of the Day!](https://www.codemash.org/session-details/?id=284248).
 
 The workshop focused on giving practical hands-on experience with Apache Kafka
