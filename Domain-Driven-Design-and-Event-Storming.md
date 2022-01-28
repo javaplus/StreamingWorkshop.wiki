@@ -22,7 +22,7 @@ problems.
 
 Event Storming is a flexible workshop format for collaborative exploration of
 complex business domains invented by Alberto Brandolini in the context of
-domain-driven design (DDD). The basic idea is to develop a the domain, models,
+Domain-Driven Design (DDD). The basic idea is to develop a the domain, models,
 bounded contexts, and ubiquitous language through a fun learning process.
 
 The following steps and images are adapted from
@@ -32,13 +32,13 @@ a template you can use in the online collaborative whiteboarding service
 
 ### Event Storming Components
 
-![Event Storming Legend](images/event-storming-0-legend.gif)
-
 Event storming is a collaborative process that involves everyone who is
 participating in creating a solution from both business and IT, as well as a
 facilitator. The result is a set of domain models, as we’ll see in the next few
 minutes. The process uses 7 basic building blocks, all centered around domain
 events.
+
+![Event Storming Legend](images/event-storming-0-legend.png)
 
 Domain Event - An event that occurs in the business process. Written in past
 tense. For example, “Customer Opted-Out” or “Customer Moved”
@@ -60,8 +60,6 @@ unit. For example, “Customer”, “Address”, or “Policy”
 
 External System - A third-party service provider such as a payment gateway or
 shipping company.
-
-![Event Storming Legend](images/event-storming-0-legend.png)
 
 These 7 building blocks are used in throughout the following four-step process.
 
@@ -144,11 +142,16 @@ Design listed above, and one of the most accessible in our experience. However,
 it's not the only approach. So Domain-Driven Design describes the pieces needed
 for architecting modern software, and Event Storming is one way to get there.
 
+Hopefully, this gives you a flavor of how DDD and Event Storming help figure out
+which integration points should be APIs and which should be Event Streams. There
+are many other questions you can answer using Event Storming, so we would
+encourage you to explore the practice further.
+
 ## Where Can I Find Out More?
 
-[Event Storming](https://eventstorming.org): The authoriative site. []()
+[Event Storming](https://eventstorming.org): The authoriative site.
 
-Other approaches to DDD:
+Other approaches to Domain-Driven Design:
 
 - [Domain Storytelling](https://domainstorytelling.org/)
 - [DDD Whirlpool](https://www.domainlanguage.com/ddd/whirlpool/)
